@@ -27,7 +27,7 @@ interface
 
 uses pu_devlist, pu_setup, u_utils, pu_indigui, XMLConf, process,
   indibaseclient, indibasedevice, indiapi, indicom, UniqueInstance, UScaleDPI,
-  Classes, SysUtils, LazFileUtils, Forms, Controls, Graphics, Dialogs,
+  Classes, SysUtils, LazFileUtils, Forms, Controls, Graphics, Dialogs, LazVersion,
   ComCtrls, StdCtrls, Grids, ExtCtrls, ActnList, Menus, LCLVersion, InterfaceBase;
 
 type
